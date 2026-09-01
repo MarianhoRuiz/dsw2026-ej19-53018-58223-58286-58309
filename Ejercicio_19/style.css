@@ -1,0 +1,19 @@
+.top-header
+{
+    border: 1px solid gray
+}
+.top-menu
+{
+    border: 1px solid red;
+    height: 30px;
+}
+.main-content
+{
+    border: 1px solid blue;
+    height: 100px;
+}
+.low-footer
+{
+    border: 1px solid green;
+    height: 30px;
+}
